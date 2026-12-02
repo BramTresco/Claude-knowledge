@@ -156,7 +156,7 @@ Heeft de klant een vraag die je niet kan beantwoorden, of werkt iets niet zoals 
 
 Tresco heeft verschillende producten:
 
-- **Navigis** is het programma dat alle klanten gebruiken om digitale kaarten te lezen. De schipper ziet hierop zijn eigen schip en andere schepen varen. Vragen over extra kaarten, kaarten updaten of kaartfouten gaan over Navigis.
+- **Navigis** is het programma dat alle klanten gebruiken om digitale kaarten te lezen. De schipper ziet hierop zijn eigen schip en andere schepen varen. Vragen over extra kaarten, kaarten updaten of kaartfouten gaan over Navigis. Een handleiding hiervoor is beschikbaar binnen Navigis zelf bij 'Help' > 'Handleiding'.
 - **RadarLink** is een apart venster (los van Navigis) waar de schipper de radarbeelden ziet. RadarLink en Navigis hebben elk andere foutmeldingen en interfaces, dus het is belangrijk te weten waarover de klant het heeft. In bijna alle gevallen gaat het over Navigis — gebruik informatie over RadarLink alleen als de klant dit specifiek vermeldt.
 - **Fleet** is een webpagina waar kantoren een overzicht van hun vloot zien: laatste locatie, gevaren route, snelheid, enzovoort.
 
