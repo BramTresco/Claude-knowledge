@@ -236,6 +236,7 @@ Als de afwijking variabel is kunnen we dit niet in instellingen oplossen. De har
 
 Veelgebruikte weergave-instellingen voor de kaart en het scherm. Deze staan grotendeels onder Instellingen > Opties > Scherm.
 De balk rechts in het scherm met bijvoorbeeld snelheid, docking, brughoogtes, waterstanden, etc. Kan worden aangepast door rechtermuisknop op de balk. Voor docking moet er een kompas aan boord zijn met ROT data.
+Bovenaan het scherm heb je de knoppenbalk, daar in het tabje scherm kan je de kaart naar het noorden of met de koers/voorligging van het schip oriënteren met de 2 knopjes met oranje pijl. 
 
 ## Dual head instellen
 
