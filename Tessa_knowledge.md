@@ -89,7 +89,7 @@ Deze kennisbank bevat alle informatie die Tessa (de Tresco supportchatbot) gebru
 
 ## TrackPilot
 
-- TTP incl. smart tracks 1 jaar: €2.500
+- TTP incl. smart tracks 1 jaar: €2.900
 - TTP interface voor EBF-piloot: €2.000
 - TTP upgrade RZ piloot: €995
 
