@@ -299,6 +299,8 @@ Zet deze aan of uit linksboven bij 'Kaart' en dan 'Details…'. Hier kies je all
 **Hoe zet ik bochtvoorspelling/baanvoorspelling aan voor eigen schip?**
 Deze optie staat bij de scheepsinstellingen ('Instellingen' > 'Schip...' wachtwoord = 0000). Bij 'Snelheidsvector (eigen schip)' kan je dit naar eigen wens instellen.
 
+**Wat zijn de minumum PC vereisten voor Navigis of TrackPilot?**
+Minstens 12GB RAM geheugen en een i5 processor. Liefst een i7.
 
 ---
 
